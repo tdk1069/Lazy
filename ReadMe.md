@@ -1,5 +1,8 @@
 # Lazy
 
+I no longer use this. an Ashita plugin has been updated and available at https://github.com/tdk1069/LuvlyGrinder if anyone would like to try it out 
+
+
 Simple helper for farming XP/CP/Trash items. So far includes:
 
   - Always Turn to face Target, even if Trust Tank pulls away from you
